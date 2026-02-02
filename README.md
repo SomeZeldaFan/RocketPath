@@ -1,6 +1,5 @@
 Project title and description
-Features (even if planned)
+Features
 Installation instructions
 Usage examples
-Contributing guidelines (optional)
 License
